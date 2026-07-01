@@ -1,0 +1,12 @@
+[
+  {"employee_id": "EMP001", "name": "Alice Johnson",  "hourly_rate": 45.0, "regular_hours": 45, "weekend_hours": 8,  "state": "CA", "years_of_service": 12},
+  {"employee_id": "EMP002", "name": "Bob Smith",      "hourly_rate": 35.0, "regular_hours": 40, "weekend_hours": 0,  "state": "NY", "years_of_service": 3},
+  {"employee_id": "EMP003", "name": "Carol White",    "hourly_rate": 55.0, "regular_hours": 42, "weekend_hours": 4,  "state": "TX", "years_of_service": 15},
+  {"employee_id": "EMP004", "name": "David Lee",      "hourly_rate": 40.0, "regular_hours": 40, "weekend_hours": 0,  "state": "FL", "years_of_service": 7},
+  {"employee_id": "EMP005", "name": "Eve Davis",      "hourly_rate": 50.0, "regular_hours": 48, "weekend_hours": 6,  "state": "WA", "years_of_service": 11},
+  {"employee_id": "EMP006", "name": "Frank Miller",   "hourly_rate": 38.0, "regular_hours": 40, "weekend_hours": 10, "state": "IL", "years_of_service": 5},
+  {"employee_id": "EMP007", "name": "Grace Wilson",   "hourly_rate": 60.0, "regular_hours": 44, "weekend_hours": 0,  "state": "PA", "years_of_service": 18},
+  {"employee_id": "EMP008", "name": "Henry Brown",    "hourly_rate": 42.0, "regular_hours": 40, "weekend_hours": 8,  "state": "OH", "years_of_service": 9},
+  {"employee_id": "EMP009", "name": "Iris Taylor",    "hourly_rate": 48.0, "regular_hours": 50, "weekend_hours": 4,  "state": "GA", "years_of_service": 13},
+  {"employee_id": "EMP010", "name": "Jack Anderson",  "hourly_rate": 52.0, "regular_hours": 40, "weekend_hours": 12, "state": "NC", "years_of_service": 2}
+]
